@@ -1,5 +1,4 @@
-# Google Season of Docs 2020 Project Report
-**Project name: LORIS training docs for open reproducible neuroscience**
+# Google Season of Docs 2020: LORIS training docs for open reproducible neuroscience Project Report
 
 ## Introduction
 The Longitudinal Online Research and Imaging System (LORIS) is a web-facing project management platform for neuroimaging research, supporting several Open Science initiatives. Documentation plays an important role in LORIS. Specifically, documentation helps LORIS users and developers to understand software details so that they may better use the platform or contribute to the software development. This project helped to improve LORIS documentation.
