@@ -4,7 +4,7 @@
 The Longitudinal Online Research and Imaging System (LORIS) is a web-facing project management platform for neuroimaging research, supporting several Open Science initiatives. Documentation plays an important role in LORIS. Specifically, documentation helps LORIS users and developers to understand software details so that they may better use the platform or contribute to the software development. This project helped to improve LORIS documentation.
 
 ## Description of the work done
-#### 1. Updated Developer installation/setup guide: 
+#### 1. Updated Developer installation/setup guide 
 During Community bonding phase, I started my project by installing LORIS VM as well as the Raisinbread dataset. I made sure that both LORIS and Raisinbread dataset worked fine. Based on my installation experience, I created a friction log: Setting up a LORIS Dev VM. After created the friction log, I created multiple comments in the How to set up a Loris DEV VM Documentation to help update the Developer installation/setup guide.
 
 #### 2. Helped with LORIS Wiki migration
