@@ -16,10 +16,13 @@ In this project, I researched into several tools to generate database diagram. B
 #### 4. Updated LORIS User Guide for LORIS release 23
 Previously, LORIS provides a user guide for Release 22. During this project, I reviewed the current LORIS User Guide, validated with LORIS release 23 software, and updated the LORIS User Guide to release 23.
 
-#### 5. Created CONP portal help text
+#### 5. Created LORIS Read the Docs Guide  
+During this project, while I was doing the Migrate LORIS wiki to Read the Docs task, I created the LORIS Read the Docs Guide and improved the guide with the help of LORIS developers.  
+
+#### 6. Created CONP portal help text
 The Canadian Open Neuroscience Platform (CONP) aims to create an interactive network of collaborations in brain research, interdisciplinary student training, international partnerships, clinical translation and open publishing. During this project, I helped to create contextual help on each page of the CONP portal by using Flask as well as content from existing docs.
 
-#### 6. Helped with docs around Release testing
+#### 7. Helped with docs around Release testing
 During this project, I participated in LORIS release 23 testing phase by updating docs around Release testing. To be specific, I reviewed current test plans for several LORIS modules and updated the test plans with the help of multiple LORIS developers.
 
 #### Merged PRs:
@@ -47,4 +50,4 @@ All of the work done can be found in either LORIS Google Drive or in the PRs lis
 ## Challenges and learnings
 There were two major challenges for me during this project. The first major challenge that I encountered was to correctly setup LORIS in my developer virtual machine. Specifically, I had some issues with loading the Raisinbread dataset, and with the help of LORIS developers, I successfully loaded the dataset into the LORIS instance in my virtual machine. Another major challenge that I had was about getting familiar with the functionalities of LORIS. As a new contributor to LORIS, there were many new things for me to learn. I spent a lot of time reading various LORIS guides and validated over my LORIS instance in virtual machine so that I may correctly create new documentation or update old documentation for LORIS.
 
-There are many things that I learned from this project. First, I improved my technical writing skills during this project. While I created or updated LORIS documentation, I received a lot of feedbacks from LORIS developers, which has taught me to write better documentation. Moreover, I improved my technical skills too. During this project, I got the chance to learn many new technologies and review technologies that I have learned or I have used before, for example SQL, Linux commands, Git, Markdown etc. Finally, I gained a lot of experience in open source software development. Since LORIS is an open source software, I used GitHub a lot during this project. By cooperating with LORIS software developers, I got the chance to learn a lot about the work flow in developing open source software.
+There are many things that I learned from this project. First, I improved my technical writing skills during this project. While I created or updated LORIS documentation, I received a lot of feedbacks from LORIS developers, which has taught me to write better documentation. Moreover, I improved my technical skills too. During this project, I got the chance to learn many new technologies and review technologies that I have learned or I have used before, for example SQL, Linux commands, Git, Markdown etc. Finally, I gained a lot of experience in open source software development. Since LORIS is an open source software, I used GitHub a lot during this project. By cooperating with LORIS software developers, I learned a lot about the work flow in developing open source software.
